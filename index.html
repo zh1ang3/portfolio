@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Zi Yang Zhang Terminal</title>
+<meta name="description" content="Zi Yang Zhang — motion, UX and 3D designer.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=IBM+Plex+Mono:wght@300;400;500&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="ruler loader-name" aria-hidden="true"><i></i><div class="hud-name"><b id="loader-name">ZI YANG ZHANG</b><span class="label">Design</span></div><i></i></div>
+  <div class="reticle" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <g class="ring-a"><circle cx="100" cy="100" r="97" fill="none" stroke="currentColor" stroke-width=".35" stroke-dasharray="1 4"/></g>
+      <g class="ring-b"><circle cx="100" cy="100" r="88" fill="none" stroke="currentColor" stroke-width=".3" stroke-dasharray="26 10 4 10"/></g>
+      <g class="ticks" stroke="currentColor" stroke-width=".5"><path d="M100 0v8M100 192v8M0 100h8M192 100h8"/></g>
+      <g class="ring-c"><path d="M100 12a88 88 0 0 1 62 25.8" fill="none" stroke="currentColor" stroke-width=".9"/><path d="M100 188a88 88 0 0 1-62-25.8" fill="none" stroke="currentColor" stroke-width=".9"/></g>
+    </svg>
+  </div>
+  <div class="scan" aria-hidden="true"></div>
+  <ol class="boot label" id="boot" aria-hidden="true"></ol>
+  <div class="loader-count" id="loader-count" aria-hidden="true">000</div>
+  <div class="loader-foot">
+    <div class="loader-bar"><i id="loader-fill"></i></div>
+    <span class="label" id="loader-pct">LOADING 000%</span>
+  </div>
+</div>
+
+<header class="topbar">
+  <a class="cell brand label" href="#home" aria-label="Zi Yang Zhang, home"><img src="assets/logo.png" alt="">Zi Yang Zhang</a>
+  <div class="clock label" aria-hidden="true"><span class="date" id="clock-date">[00] [00] [0000] CE ·</span><span id="clock-time">00:00:00</span></div>
+  <nav class="nav label" aria-label="Main">
+    <a href="#about">About</a><span class="sep" aria-hidden="true">◆</span>
+    <a href="#portfolio">Portfolio</a><span class="sep" aria-hidden="true">◆</span>
+    <a href="#b-sides">B-Sides</a><span class="sep" aria-hidden="true">◆</span>
+    <a href="#resume">Resume</a><span class="sep" aria-hidden="true">◆</span>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section class="view home" id="view-home" aria-label="Home">
+    <canvas class="pixfield" id="pixfield" aria-hidden="true"></canvas>
+    <div>
+      <div class="win-slot" id="win-slot">
+        <div class="window" id="win" data-perch role="region" aria-labelledby="roller">
+          <div class="window-bar">
+            <span class="sys" aria-hidden="true">[▪]</span>
+            <svg class="folder" viewBox="0 0 13 11" aria-hidden="true"><path d="M.5 1.5h4l1 1.5h7v7.5H.5z" fill="none" stroke="currentColor"/></svg>
+            <h2 class="roller" id="roller"><span>Welcome to my Portfolio</span></h2>
+            <div class="win-actions">
+              <a class="chip" id="case-link" href="#panty-stocking" hidden>View case study</a>
+              <button class="exit" id="exit" aria-label="Close portfolio">EXIT<svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1 1l8 8M9 1L1 9" stroke="currentColor" stroke-width="1.5"/></svg></button>
+            </div>
+          </div>
+          <div class="layers">
+            <div class="home-layer">
+              <div class="dots" aria-hidden="true"></div>
+              <canvas class="bloom" id="bloom" aria-hidden="true"></canvas>
+              <div class="ruler" aria-hidden="true"><i></i><div class="hud-name"><b>ZI YANG ZHANG</b><span class="label">Design</span></div><i></i></div>
+              <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <div class="marks" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="hello">
+                <p class="ticker" aria-live="off"><span id="ticker-text">Hi, I’m Zi</span><span class="caret" aria-hidden="true"></span></p>
+                <p class="sub label">Motion · UX · 3D</p>
+                <a class="hud-btn" href="#portfolio">[ Enter portfolio ]</a>
+              </div>
+            </div>
+            <div class="port-layer" id="port-layer">
+              <div class="port-index" id="grid">
+                <div class="port-head">
+                  <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+                  <h2>PORTFOLIO</h2>
+                </div>
+                <p class="tags label">Motion<span>◆</span>Title sequence<span>◆</span>Branding<span>◆</span>Identity</p>
+                <div class="tiles">
+                  <button class="card" data-project="ps"><span class="tile-id label">001</span><div class="thumb" data-perch><video class="tv" data-src="assets/video/panty-stocking.mp4" poster="assets/thumb-ps.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div><span class="tile-label label">Panty &amp; Stocking Title Sequence<em>MOV</em></span></button>
+                  <button class="card" data-project="gm"><span class="tile-id label">002</span><div class="thumb" data-perch><video class="tv" data-src="assets/video/gentle-monster.mp4" poster="assets/video/gm-poster.jpg" muted loop playsinline preload="none" aria-hidden="true"></video></div><span class="tile-label label">GENTLE MONSTER Brand Identity<em>MOV</em></span></button>
+                </div>
+              </div>
+              <div class="project" id="project" hidden>
+                <button class="back-pill label" id="back">&lt; Back</button>
+                <div class="media" id="media"></div>
+                <p id="project-blurb"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDY -->
+  <article class="view case" id="view-case" hidden aria-labelledby="case-title">
+    <div class="panel">
+      <div class="panel-bar label"><span><b>[▪]</b> Case file 001</span><span>Motion / title sequence</span></div>
+      <div class="case-head">
+        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h1 class="case-title" id="case-title">Panty &amp; Stocking Title Sequence</h1>
+        <dl class="meta">
+          <div><dt class="label">Timeline</dt><dd>October 22 – December 16</dd></div>
+          <div><dt class="label">Skills</dt><dd>Graphic Design, Animation, Storytelling</dd></div>
+          <div><dt class="label">Tools</dt><dd>After Effects, Illustrator</dd></div>
+        </dl>
+      </div>
+      <div class="hero">
+        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <video id="case-video" src="assets/video/panty-stocking.mp4" poster="assets/video/ps-poster.jpg" preload="metadata" playsinline aria-label="Panty &amp; Stocking title sequence"></video>
+        <button class="play-btn label" id="case-play" aria-label="Play the title sequence"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>Play</button>
+      </div>
+    </div>
+    <div class="case-body">
+      <section class="panel section">
+        <h2>Overview</h2>
+        <p class="prose">For this project, I created a title sequence inspired by Panty &amp; Stocking with Garterbelt. My goal was to reinterpret the visual identity of the series through a fast-paced motion piece that captures its bold, chaotic, and playful personality. I focused on combining graphic design, typography, color, and animation to create something that feels energetic while still being visually organized.</p>
+      </section>
+      <section class="panel">
+        <div class="two-col">
+          <div>
+            <h2 class="label">The Problem</h2>
+            <p class="prose">The challenge was to create a title sequence that captured the bold and energetic style of Panty &amp; Stocking while working primarily with vector art. Since the original series has a very distinct anime style with exaggerated characters, bright colors, and detailed visuals, I needed to simplify these elements without losing the personality of the source material.</p>
+          </div>
+          <div>
+            <h2 class="label">The Solution</h2>
+            <p class="prose">I recreated key visual elements as vector art and used simplified shapes, bold outlines, and bright colors to build a consistent visual style throughout the sequence. I then animated these vector elements through movement, scaling, rotation, and transitions to create a fast-paced title sequence. Using vector art also allowed me to easily adjust the size, position, and the individual elements of each composition while still keeping everything clean and consistent.</p>
+          </div>
+        </div>
+      </section>
+      <section class="panel section">
+        <h2>Visual Reference</h2>
+        <div class="collage" data-perch><img src="assets/ref-visual.jpg" alt="Stills from Panty &amp; Stocking with Garterbelt used as visual reference" loading="lazy"></div>
+      </section>
+      <section class="panel section">
+        <h2>Moodboard</h2>
+        <div class="collage" data-perch><img src="assets/ref-mood.jpg" alt="Moodboard of bold, flat, high-contrast character illustrations" loading="lazy"></div>
+      </section>
+      <section class="panel section">
+        <h2>Styleframe</h2>
+        <div class="collage" data-perch><img src="assets/ref-style.jpg" alt="Twelve styleframes from the title sequence" loading="lazy"></div>
+      </section>
+      <section class="panel section">
+        <h2>What I’ve Learned</h2>
+        <div class="learned">
+          <p>The biggest thing I learned from this project was how much I could simplify and still have it feel like Panty &amp; Stocking. The show has so much detail, so I had to figure out which parts actually matter, like the colors, the outlines, and the overall shapes of things. Working in vector also made animating way easier, because I could move, scale, and re-time pieces in After Effects without having to redraw anything. It showed me that a lot of the energy in a title sequence comes from the timing and movement.</p>
+        </div>
+      </section>
+    </div>
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="" width="26" height="27">
+          <span class="name">ZI YANG ZHANG</span>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col"><h3 class="label">Work</h3><ul><li><a href="#portfolio">Portfolio</a></li><li><a href="#panty-stocking">Panty &amp; Stocking</a></li><li><a href="#b-sides">B-Sides</a></li></ul></div>
+          <div class="footer-col"><h3 class="label">About</h3><ul><li><a href="#about">About me</a></li><li><a href="#resume">Resume</a></li></ul></div>
+          <div class="footer-col"><h3 class="label">Say hi</h3><ul><li><a href="#contact">Contact</a></li></ul></div>
+        </div>
+      </div>
+      <p class="copyright label">© <span id="year">2026</span> Zi Yang Zhang</p>
+    </footer>
+  </article>
+
+  <!-- PLACEHOLDER PAGES -->
+  <section class="view stub" id="view-stub" hidden aria-labelledby="stub-title">
+    <div class="window" data-perch>
+      <div class="window-bar"><span class="sys" aria-hidden="true">[▪]</span><span>Directory</span></div>
+      <div class="stub-body">
+        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="label status">Status: under construction</p>
+        <h1 id="stub-title">About</h1>
+        <p id="stub-copy">This page is still being built.</p>
+        <a class="hud-btn" href="#portfolio">[ See my work ]</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="scrim" id="scrim"></div>
+<div class="scanlines" aria-hidden="true"></div>
+
+<!-- three.js r128 draws the 3D lily and butterfly (a local copy, so the site works offline) -->
+<script src="vendor/three.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
