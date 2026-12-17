@@ -1,0 +1,520 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zi Yang Zhang Terminal</title>
+<meta name="description" content="Zi Yang Zhang: motion, UI/UX and 3D designer.">
+<link rel="icon" href="assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500&family=IBM+Plex+Mono:wght@300;400;500&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="backdrop" aria-hidden="true"></div>
+
+<div class="loader" id="loader" role="status" aria-live="polite">
+  <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <div class="ruler loader-name" aria-hidden="true"><i></i><div class="hud-name"><b id="loader-name">ZI YANG ZHANG</b><span class="label">Design</span></div><i></i></div>
+  <div class="reticle" aria-hidden="true">
+    <svg viewBox="0 0 200 200">
+      <g class="ring-a"><circle cx="100" cy="100" r="97" fill="none" stroke="currentColor" stroke-width=".35" stroke-dasharray="1 4"/></g>
+      <g class="ring-b"><circle cx="100" cy="100" r="88" fill="none" stroke="currentColor" stroke-width=".3" stroke-dasharray="26 10 4 10"/></g>
+      <g class="ticks" stroke="currentColor" stroke-width=".5"><path d="M100 0v8M100 192v8M0 100h8M192 100h8"/></g>
+      <g class="ring-c"><path d="M100 12a88 88 0 0 1 62 25.8" fill="none" stroke="currentColor" stroke-width=".9"/><path d="M100 188a88 88 0 0 1-62-25.8" fill="none" stroke="currentColor" stroke-width=".9"/></g>
+    </svg>
+  </div>
+  <div class="scan" aria-hidden="true"></div>
+  <ol class="boot label" id="boot" aria-hidden="true"></ol>
+  <div class="loader-count" id="loader-count" aria-hidden="true">000</div>
+  <div class="loader-foot">
+    <div class="loader-bar"><i id="loader-fill"></i></div>
+    <span class="label" id="loader-pct">LOADING 000%</span>
+  </div>
+</div>
+
+<header class="topbar">
+  <a class="cell brand label" href="#home" aria-label="Zi Yang Zhang, home"><img src="assets/logo.png" alt="">Zi Yang Zhang</a>
+  <div class="clock label"><span class="date" id="clock-date" aria-hidden="true">[00] [00] [0000] CE ·</span><span id="clock-time" aria-hidden="true">00:00:00</span><button class="snd" id="snd" type="button" aria-pressed="true" aria-label="Sound effects" title="Sound effects"><span class="snd-bars" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="snd-txt">On</span></button></div>
+  <nav class="nav label" aria-label="Main">
+    <a href="#about">About</a><span class="sep" aria-hidden="true">◆</span>
+    <a href="#portfolio">Portfolio</a><span class="sep" aria-hidden="true">◆</span>
+    <a href="#b-sides">B-Sides</a><span class="sep" aria-hidden="true">◆</span>
+    <a href="#resume">Resume</a><span class="sep" aria-hidden="true">◆</span>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <!-- HOME -->
+  <section class="view home" id="view-home" aria-label="Home">
+    <canvas class="pixfield" id="pixfield" aria-hidden="true"></canvas>
+    <div>
+      <div class="win-slot" id="win-slot">
+        <div class="window" id="home-win" role="region" aria-labelledby="home-title">
+          <div class="window-bar">
+            <span class="sys" aria-hidden="true">[▪]</span>
+            <svg class="folder" viewBox="0 0 13 11" aria-hidden="true"><path d="M.5 1.5h4l1 1.5h7v7.5H.5z" fill="none" stroke="currentColor"/></svg>
+            <h2 class="roller" id="home-title"><span>Welcome to my Portfolio</span></h2>
+          </div>
+          <div class="layers">
+            <div class="home-layer">
+              <div class="dots" aria-hidden="true"></div>
+              <canvas class="bloom" id="bloom" aria-hidden="true"></canvas>
+              <div class="ruler" aria-hidden="true"><i></i><div class="hud-name"><b>ZI YANG ZHANG</b><span class="label">Design</span></div><i></i></div>
+              <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+              <div class="marks" aria-hidden="true"><i></i><i></i><i></i></div>
+              <div class="hello">
+                <p class="ticker" aria-live="off"><span class="tk-line"><span id="ticker-text">Hi, I’m Zi</span><span class="caret" aria-hidden="true"></span></span></p>
+                <p class="sub label">Motion · UI/UX · 3D</p>
+                <a class="hud-btn" href="#portfolio">[ Enter portfolio ]</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CASE STUDY -->
+  <article class="view case" id="view-case" hidden aria-labelledby="case-title">
+    <div class="panel">
+      <div class="panel-bar label"><span><b>[▪]</b> Case file 001</span><span>Motion / title sequence</span></div>
+      <div class="case-head">
+        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h1 class="case-title" id="case-title">Panty &amp; Stocking Title Sequence</h1>
+        <dl class="meta">
+          <div><dt class="label">Timeline</dt><dd>October 22 – December 16</dd></div>
+          <div><dt class="label">Skills</dt><dd>Graphic Design, Animation, Storytelling</dd></div>
+          <div><dt class="label">Tools</dt><dd>After Effects, Illustrator</dd></div>
+        </dl>
+      </div>
+      <div class="hero">
+        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <video id="case-video" src="assets/video/panty-stocking.mp4" poster="assets/video/ps-poster.jpg" preload="metadata" playsinline aria-label="Panty &amp; Stocking title sequence"></video>
+        <button class="play-btn label" id="case-play" aria-label="Play the title sequence"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>Play</button>
+      </div>
+    </div>
+    <div class="case-body">
+      <section class="panel section">
+        <h2>Overview</h2>
+        <p class="prose">For this project, I created a title sequence inspired by Panty &amp; Stocking with Garterbelt. My goal was to reinterpret the visual identity of the series through a fast-paced motion piece that captures its bold, chaotic, and playful personality. I focused on combining graphic design, typography, color, and animation to create something that feels energetic while still being visually organized.</p>
+      </section>
+      <section class="panel">
+        <div class="two-col">
+          <div>
+            <h2 class="label">The Problem</h2>
+            <p class="prose">The challenge was to create a title sequence that captured the bold and energetic style of Panty &amp; Stocking while working primarily with vector art. Since the original series has a very distinct anime style with exaggerated characters, bright colors, and detailed visuals, I needed to simplify these elements without losing the personality of the source material.</p>
+          </div>
+          <div>
+            <h2 class="label">The Solution</h2>
+            <p class="prose">I recreated key visual elements as vector art and used simplified shapes, bold outlines, and bright colors to build a consistent visual style throughout the sequence. I then animated these vector elements through movement, scaling, rotation, and transitions to create a fast-paced title sequence. Using vector art also allowed me to easily adjust the size, position, and the individual elements of each composition while still keeping everything clean and consistent.</p>
+          </div>
+        </div>
+      </section>
+      <section class="panel section">
+        <h2>Visual Reference</h2>
+        <div class="collage" data-perch><img src="assets/ref-visual.jpg" alt="Stills from Panty &amp; Stocking with Garterbelt used as visual reference" loading="lazy"></div>
+      </section>
+      <section class="panel section">
+        <h2>Moodboard</h2>
+        <div class="collage" data-perch><img src="assets/ref-mood.jpg" alt="Moodboard of bold, flat, high-contrast character illustrations" loading="lazy"></div>
+      </section>
+      <section class="panel section">
+        <h2>Styleframe</h2>
+        <div class="collage" data-perch><img src="assets/ref-style.jpg" alt="Twelve styleframes from the title sequence" loading="lazy"></div>
+      </section>
+      <section class="panel section">
+        <h2>What I’ve Learned</h2>
+        <div class="learned">
+          <p>The biggest thing I learned from this project was how much I could simplify and still have it feel like Panty &amp; Stocking. The show has so much detail, so I had to figure out which parts actually matter, like the colors, the outlines, and the overall shapes of things. Working in vector also made animating way easier, because I could move, scale, and re-time pieces in After Effects without having to redraw anything. It showed me that a lot of the energy in a title sequence comes from the timing and movement.</p>
+        </div>
+      </section>
+    </div>
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="" width="26" height="27">
+          <span class="name">ZI YANG ZHANG</span>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col"><h3 class="label">Work</h3><ul><li><a href="#portfolio">Portfolio</a></li><li><a href="#panty-stocking">Panty &amp; Stocking</a></li><li><a href="#gentle-monster">Gentle Monster</a></li><li><a href="#creative-collision">Creative Collision</a></li><li><a href="#b-sides">B-Sides</a></li></ul></div>
+          <div class="footer-col"><h3 class="label">About</h3><ul><li><a href="#about">About me</a></li><li><a href="#resume">Resume</a></li></ul></div>
+          <div class="footer-col"><h3 class="label">Say hi</h3><ul><li><a href="#contact">Contact</a></li></ul></div>
+        </div>
+      </div>
+      <p class="copyright label">© <span id="year" data-year>2026</span> Zi Yang Zhang</p>
+    </footer>
+  </article>
+
+  <!-- CASE STUDY 002: GENTLE MONSTER -->
+  <article class="view case" id="view-case-gm" hidden aria-labelledby="gm-title">
+    <div class="panel">
+      <div class="panel-bar label"><span><b>[▪]</b> Case file 002</span><span>Motion / brand identity</span></div>
+      <div class="case-head">
+        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h1 class="case-title" id="gm-title">GENTLE MONSTER Brand Identity</h1>
+        <dl class="meta">
+          <div><dt class="label">Skills</dt><dd>Branding, Motion Design, Storyboarding</dd></div>
+          <div><dt class="label">Tools</dt><dd>Blender, After Effects</dd></div>
+        </dl>
+      </div>
+      <div class="hero">
+        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <video src="assets/video/gentle-monster.mp4" poster="assets/video/gm-poster.jpg" preload="metadata" playsinline aria-label="GENTLE MONSTER brand identity motion piece"></video>
+        <button class="play-btn label" aria-label="Play the brand identity piece"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>Play</button>
+      </div>
+      <p class="credit label">♪ Music: “Gala” by XG</p>
+    </div>
+    <div class="case-body">
+      <section class="panel section">
+        <h2>Overview</h2>
+        <p class="prose">For this project, I created a motion-based brand identity for GENTLE MONSTER, the Seoul eyewear and lifestyle brand founded in 2011 by Hankook Kim, known for turning glasses into artistic fashion pieces and blending high fashion with contemporary art and immersive retail. My goal was to capture that avant-garde, experimental attitude in a short motion piece, then carry the same look across horizontal, vertical and square formats and into real-world mockups. I focused on a cold, metallic and futuristic visual language, with bold typography and sharp, glinting details.</p>
+      </section>
+      <section class="panel">
+        <div class="two-col">
+          <div>
+            <h2 class="label">The Problem</h2>
+            <p class="prose">The challenge was to build an identity that feels as bold and unexpected as Gentle Monster itself. The brand is known for immersive stores and art-driven campaigns, so a simple logo animation wouldn’t be enough. I needed a visual system with real attitude that still worked across different screen sizes, from a wide display down to a phone, without losing its impact.</p>
+          </div>
+          <div>
+            <h2 class="label">The Solution</h2>
+            <p class="prose">I built the identity around chrome. Starting from a moodboard of liquid metal, iridescent 3D forms and sharp sci-fi details, I designed metallic shapes that catch the light with star-like glints, then paired them with heavy repeating “BE BOLD” typography, a sunglasses silhouette and a chrome GENTLE MONSTER wordmark. Keeping the palette to black, white and silver made everything feel cold and futuristic, and let the reflections and sparkles do the work.</p>
+          </div>
+        </div>
+      </section>
+      <section class="panel section">
+        <h2>Moodboard</h2>
+        <div class="collage" data-perch><img src="assets/gm/gm-moodboard.jpg" alt="Moodboard of chrome and iridescent 3D forms, a liquid-metal surface, a glossy flower sculpture and a chrome cartoon cat" loading="lazy"></div>
+      </section>
+      <section class="panel section">
+        <h2>Storyboard</h2>
+        <div class="collage" data-perch><img src="assets/gm/gm-storyboard.jpg" alt="Six pencil storyboard sketches: a flower, an infinity symbol, twisting lettering, a thorn-like shape, sunglasses and the GENTLE MONSTER wordmark" loading="lazy"></div>
+      </section>
+      <section class="panel section">
+        <h2>Styleframe</h2>
+        <div class="collage stack" data-perch>
+          <img src="assets/gm/gm-frames-h.jpg" alt="Six horizontal style frames: a sparkling chrome ring, repeating BE BOLD type, chrome shapes with star glints, light streaks, a sunglasses silhouette and the chrome wordmark" loading="lazy">
+          <img src="assets/gm/gm-frames-v.jpg" alt="The same six style frames in a vertical format" loading="lazy">
+          <img class="sq" src="assets/gm/gm-frames-sq.jpg" alt="The same six style frames in a square format" loading="lazy">
+        </div>
+      </section>
+      <section class="panel section">
+        <h2>Digital Mockups</h2>
+        <div class="collage" data-perch><img src="assets/gm/gm-mockups.jpg" alt="Mockups: the GENTLE MONSTER wordmark on a large screen in a concrete space, and the chrome visuals on a laptop, phone and tablet" loading="lazy"></div>
+      </section>
+      <section class="panel section">
+        <h2>What I’ve Learned</h2>
+        <div class="learned">
+          <p>The biggest thing I learned from this project was how much a clear set of keywords can guide a whole identity. Whenever I wasn’t sure about a choice, I checked it against cold, metallic, futuristic, bold, sharp and attitude, and that kept everything consistent. Designing the same frames in horizontal, vertical and square formats also taught me to think of composition as a system instead of one perfect frame, because something that looks great wide can feel cramped or empty when it’s tall. It showed me that a brand identity is less about a single logo and more about a look that holds up everywhere it shows up.</p>
+        </div>
+      </section>
+    </div>
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="" width="26" height="27">
+          <span class="name">ZI YANG ZHANG</span>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col"><h3 class="label">Work</h3><ul><li><a href="#portfolio">Portfolio</a></li><li><a href="#panty-stocking">Panty &amp; Stocking</a></li><li><a href="#gentle-monster">Gentle Monster</a></li><li><a href="#creative-collision">Creative Collision</a></li><li><a href="#b-sides">B-Sides</a></li></ul></div>
+          <div class="footer-col"><h3 class="label">About</h3><ul><li><a href="#about">About me</a></li><li><a href="#resume">Resume</a></li></ul></div>
+          <div class="footer-col"><h3 class="label">Say hi</h3><ul><li><a href="#contact">Contact</a></li></ul></div>
+        </div>
+      </div>
+      <p class="copyright label">© <span data-year>2026</span> Zi Yang Zhang</p>
+    </footer>
+  </article>
+
+  <!-- CASE STUDY 003: CREATIVE COLLISION -->
+  <article class="view case" id="view-case-cc" hidden aria-labelledby="cc-title">
+    <div class="panel">
+      <div class="panel-bar label"><span><b>[▪]</b> Case file 003</span><span>Motion / collaboration</span></div>
+      <div class="case-head">
+        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <h1 class="case-title" id="cc-title">Creative Collision: Gravity</h1>
+        <dl class="meta">
+          <div><dt class="label">Timeline</dt><dd>3 days</dd></div>
+          <div><dt class="label">Skills</dt><dd>Collaboration, Concept Development, Motion Design</dd></div>
+          <div><dt class="label">Tools</dt><dd>Blender, After Effects, Claude</dd></div>
+        </dl>
+      </div>
+      <div class="hero">
+        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <video src="assets/video/creative-collision-gravity.mp4" poster="assets/video/cc-poster.jpg" preload="metadata" playsinline aria-label="Creative Collision: Gravity"></video>
+        <button class="play-btn label" aria-label="Play Creative Collision: Gravity"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg>Play</button>
+      </div>
+      <p class="credit label">Made with Addison Mayhew, Amelia Hunkele, Jayden Arnitz, John Hodges, Katsiaryna Saputo, Lili Weber, Matthew Scheinman, Nathan McComber and Vanessa Dawkins</p>
+    </div>
+    <div class="case-body">
+      <section class="panel section">
+        <h2>Overview</h2>
+        <p class="prose">Creative Collision is an event that brings together every year of New Media Design and the Visual Communication Design graduate program to make something in just three days, based on a prompt given at the start. Groups mix students from different years, and ours was ten designers working with the prompt “Gravity”. The end product was a single MP4 exactly 19.62 seconds long, twice the 9.81 m/s² of Earth’s gravity. Between us we covered photography and video, TouchDesigner, After Effects, Cinema 4D, web and branding, so instead of picking one style we made the piece fully multimedia, mixing 3D, 2D, film, photo, collage and animation into one answer to the question “What is gravity?” My part was the “What is gravity?” website that opens and closes the piece, the black and white surreal world where a water drop turns into a black hole, the fast transitions from 0:07 to 0:08, a rapid run of circular images from a ball bearing to a spinning record, and the transitions that connect everyone’s videos into one.</p>
+      </section>
+      <section class="panel">
+        <div class="two-col">
+          <div>
+            <h2 class="label">The Problem</h2>
+            <p class="prose">Ten people from different years, working in completely different mediums and meeting for the first time as a team, can easily end up with ten separate clips stitched together. With only three days to make it and under 20 seconds of screen time, 589 frames in total, there was no room for anything that didn’t move the piece forward, and every style change risked feeling like a hard cut instead of part of one idea.</p>
+          </div>
+          <div>
+            <h2 class="label">The Solution</h2>
+            <p class="prose">We agreed on a shared language before anyone started: circles, rings, spirals and organic blobs for shape; falling, orbiting, stretching, compressing and snapping back for movement. We split the 19.62 seconds into four acts, Order, Attraction, Disruption and Collapse / Rebirth, so the piece starts on a single point of attraction, pulls everything together, breaks apart through collage, film, 3D and inverted gravity, then spirals back into the opening frame. Each segment inherits something from the one before it, so the transformations themselves become the spectacle.</p>
+          </div>
+        </div>
+      </section>
+      <section class="panel section">
+        <h2>Brainstorm</h2>
+        <div class="collage grid g3" data-perch>
+          <img src="assets/cc/cc-board-1.jpg" alt="Whiteboard brainstorm listing mediums like photo, 3D, collage, stop-motion and web" loading="lazy">
+          <img src="assets/cc/cc-board-2.jpg" alt="Whiteboard with timing notes for 19.62 seconds and early sketches of the sequence" loading="lazy">
+          <img src="assets/cc/cc-board-3.jpg" alt="Whiteboard story map: What is gravity, enter the wormhole, interaction, orbit, energy, moon" loading="lazy">
+        </div>
+      </section>
+      <section class="panel section">
+        <h2>My Work</h2>
+        <div class="collage stack" data-perch>
+          <div class="grid g2">
+          <img src="assets/cc/cc-mine-1.jpg" alt="The What is gravity? website that opens and closes the piece" loading="lazy">
+          <img src="assets/cc/cc-mine-2.jpg" alt="A black and white surreal world with a floating black sphere and chrome shapes" loading="lazy">
+          <img src="assets/cc/cc-mine-3.jpg" alt="A water drop falling from the black sphere in the surreal world" loading="lazy">
+          <img src="assets/cc/cc-mine-4.jpg" alt="The water drop turned into a swirling black hole with iridescent rings" loading="lazy">
+        </div>
+          <div class="grid g3">
+          <img src="assets/cc/cc-fast-1.jpg" alt="A steel ball bearing seen head-on" loading="lazy">
+          <img src="assets/cc/cc-fast-2.jpg" alt="An iridescent soap bubble reflecting trees" loading="lazy">
+          <img src="assets/cc/cc-fast-3.jpg" alt="A round porthole in a dark room looking into an aquarium" loading="lazy">
+          <img src="assets/cc/cc-fast-4.jpg" alt="A compass lying on a map of South America" loading="lazy">
+          <img src="assets/cc/cc-fast-5.jpg" alt="A vintage alarm clock" loading="lazy">
+          <img src="assets/cc/cc-fast-6.jpg" alt="A record spinning on a turntable" loading="lazy">
+        </div>
+        </div>
+      </section>
+      <section class="panel section">
+        <h2>What I’ve Learned</h2>
+        <div class="learned">
+          <p>The biggest thing I learned from this project was how to make work with nine other people, from different years and with different strengths, without it turning into a mash-up in just three days. Since I made the transitions connecting everyone’s videos, I had to understand every part of the piece, not just my own, and find a shape or movement in one clip that could carry into the next. Having only 19.62 seconds also taught me how much has to happen in every second of a short piece, and that a good transition can carry as much meaning as the shots on either side of it.</p>
+        </div>
+      </section>
+    </div>
+    <footer class="footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo.png" alt="" width="26" height="27">
+          <span class="name">ZI YANG ZHANG</span>
+        </div>
+        <div class="footer-cols">
+          <div class="footer-col"><h3 class="label">Work</h3><ul><li><a href="#portfolio">Portfolio</a></li><li><a href="#panty-stocking">Panty &amp; Stocking</a></li><li><a href="#gentle-monster">Gentle Monster</a></li><li><a href="#creative-collision">Creative Collision</a></li><li><a href="#b-sides">B-Sides</a></li></ul></div>
+          <div class="footer-col"><h3 class="label">About</h3><ul><li><a href="#about">About me</a></li><li><a href="#resume">Resume</a></li></ul></div>
+          <div class="footer-col"><h3 class="label">Say hi</h3><ul><li><a href="#contact">Contact</a></li></ul></div>
+        </div>
+      </div>
+      <p class="copyright label">© <span data-year>2026</span> Zi Yang Zhang</p>
+    </footer>
+  </article>
+
+  <!-- ABOUT -->
+  <section class="view about" id="view-about" hidden aria-labelledby="about-title">
+    <div class="about-bar">
+      <span class="sys" aria-hidden="true">[▪]</span>
+      <svg class="folder" viewBox="0 0 13 11" aria-hidden="true"><path d="M.5 1.5h4l1 1.5h7v7.5H.5z" fill="none" stroke="currentColor"/></svg>
+      <b>About</b>
+    </div>
+    <div class="ruler about-ruler" aria-hidden="true"><i></i><div class="hud-name"><b>ZI YANG ZHANG</b><span class="label">Design</span></div><i></i></div>
+    <div class="about-grid">
+      <figure class="portrait" id="portrait">
+        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="ph" aria-hidden="true"><img src="assets/logo.png" alt=""></div>
+        <figcaption class="label"><span>Subject 01</span><span>Zi Yang Zhang</span></figcaption>
+      </figure>
+      <div class="about-main">
+        <div class="about-intro">
+          <h1 class="about-title" id="about-title">Zi Yang Zhang</h1>
+          <p class="about-lede">A generalist designer exploring how color shapes emotion, perception and interaction.</p>
+          <div class="about-copy">
+            <p>Hello! I’m Zi Yang Zhang, a designer currently studying at the Rochester Institute of Technology, where I’m pursuing a BFA in New Media Design. I’d describe myself as a generalist. I like to try a bit of everything, and my work moves between motion, interactive design, 3D and visual systems, depending on what an idea needs.</p>
+            <p>The thread that runs through almost all of it is color. I’m fascinated by how color shapes the way we feel, what we notice and how we interact with something: how one shift in hue can make a screen feel calm or electric, or turn a title card into a punchline. I’m drawn to playful, bold and expressive palettes, and I often treat color as the center of a project rather than the finishing touch. It’s usually the thing that carries the mood and brings the idea to life.</p>
+            <p>Whether I’m building a title sequence, a brand identity or a digital experience, I think of design as storytelling. I like to start by simplifying an idea down to its essentials, like its shapes, its rhythm and its palette, then experiment until the visuals, the movement and the interaction are all telling the same story. Working across mediums keeps me curious, and what I learn in one tends to show up in another: timing from motion shapes how an interface responds, and thinking in systems from branding shapes how a whole piece holds together.</p>
+            <p>As I keep growing as a designer, I want to push creative boundaries and take real risks with color, form and interaction, while making work that feels both engaging and intentional. If you have a project in mind, I’d love to hear about it.</p>
+          </div>
+        </div>
+        <dl class="meta">
+          <div><dt class="label">Education</dt><dd>BFA New Media Design, Rochester Institute of Technology</dd></div>
+          <div><dt class="label">Disciplines</dt><dd>Motion, interactive design, 3D</dd></div>
+          <div><dt class="label">Tools</dt><dd>After Effects, Blender, Illustrator, Figma</dd></div>
+          <div><dt class="label">Focus</dt><dd>Color, visual systems, storytelling</dd></div>
+        </dl>
+        <section class="about-sec" aria-labelledby="about-do">
+          <h2 id="about-do">What I do</h2>
+          <div class="disciplines">
+            <div class="discipline"><span class="label">01</span><h3>Motion</h3><p>Title sequences and brand motion, where timing, rhythm and color carry the energy.</p></div>
+            <div class="discipline"><span class="label">02</span><h3>Interactive</h3><p>UI/UX and digital experiences that use color and small moments of feedback to guide how people feel and move.</p></div>
+            <div class="discipline"><span class="label">03</span><h3>3D</h3><p>Objects and scenes built from light, material and depth, and how color behaves in space.</p></div>
+          </div>
+        </section>
+        <section class="about-sec" aria-labelledby="about-work">
+          <h2 id="about-work">Selected work</h2>
+          <ul class="work-list">
+            <li><a class="work-row" href="#panty-stocking"><span class="num label">001</span><span class="name">Panty &amp; Stocking Title Sequence</span><span class="kind label">Case study</span><span class="go" aria-hidden="true">→</span></a></li>
+            <li><a class="work-row" href="#gentle-monster"><span class="num label">002</span><span class="name">GENTLE MONSTER Brand Identity</span><span class="kind label">Case study</span><span class="go" aria-hidden="true">→</span></a></li>
+            <li><a class="work-row" href="#creative-collision"><span class="num label">003</span><span class="name">Creative Collision: Gravity</span><span class="kind label">Case study</span><span class="go" aria-hidden="true">→</span></a></li>
+          </ul>
+        </section>
+        <section class="about-sec" aria-labelledby="about-hi">
+          <h2 id="about-hi">Say hi</h2>
+          <div class="about-cta">
+            <a class="hud-btn" href="#contact">[ Contact ]</a>
+            <a class="hud-btn" href="#resume">[ Resume ]</a>
+            <a class="hud-btn" href="#portfolio">[ See my work ]</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="view contact" id="view-contact" hidden aria-labelledby="contact-title">
+    <div class="about-bar">
+      <span class="sys" aria-hidden="true">[▪]</span>
+      <svg class="folder" viewBox="0 0 13 11" aria-hidden="true"><path d="M.5 1.5h4l1 1.5h7v7.5H.5z" fill="none" stroke="currentColor"/></svg>
+      <b>Contact</b>
+    </div>
+    <div class="ruler about-ruler" aria-hidden="true"><i></i><div class="hud-name"><b>ZI YANG ZHANG</b><span class="label">Contact</span></div><i></i></div>
+    <div class="contact-head">
+      <h1 class="contact-title" id="contact-title">Send a signal</h1>
+      <p class="contact-lede">Got a project, an idea, or just want to say hi? Pick a channel, write your message and transmit.</p>
+    </div>
+
+    <div class="console">
+      <div class="scope-side">
+        <div class="dial label" aria-live="polite">
+          <span>Freq <b id="c-freq">88.1</b> MHz</span>
+          <span>Channel <b id="c-chan">Job opportunity</b></span>
+          <span>Signal<span class="bars" id="c-bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></span>
+          <button class="static-btn" type="button" id="static-btn" aria-pressed="true" title="Radio static">Static <b id="static-txt">On</b></button>
+        </div>
+        <div class="scope" id="scope">
+          <canvas id="scope-cv" aria-hidden="true"></canvas>
+          <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <span class="scope-hint label" id="scope-hint">Move across the screen to tune in · click to switch channel</span>
+        </div>
+        <div class="tuner" role="group" aria-label="Channel">
+          <button type="button" data-ch="0" aria-pressed="true"><span class="label">CH 01<i> · 88.1</i></span><span>Job opportunity</span></button>
+          <button type="button" data-ch="1" aria-pressed="false"><span class="label">CH 02<i> · 96.3</i></span><span>Collaborate</span></button>
+          <button type="button" data-ch="2" aria-pressed="false"><span class="label">CH 03<i> · 104.7</i></span><span>Commission</span></button>
+        </div>
+      </div>
+
+      <form class="composer" id="composer" novalidate>
+        <div class="field"><label class="label" for="c-name">Your name</label><input id="c-name" name="name" autocomplete="name" placeholder="Who's calling?"></div>
+        <div class="field"><label class="label" for="c-email">Your email</label><input id="c-email" name="email" type="email" autocomplete="email" placeholder="So I can write back"></div>
+        <div class="field"><label class="label" for="c-msg"><span>Message</span><span id="c-count">0 / 1000</span></label><textarea id="c-msg" name="message" maxlength="1000" placeholder="Say anything. Projects, ideas, a hello."></textarea></div>
+        <div class="composer-foot">
+          <div class="tx-meter" aria-hidden="true"><i id="tx-bar"></i></div>
+          <button class="hud-btn tx" id="tx" type="submit">[ Transmit ]</button>
+        </div>
+        <div class="sent" id="sent" hidden>
+          <span class="label" id="sent-k">Transmission ready</span>
+          <h2>Signal locked in.</h2>
+          <p>One last step: this page can't send email by itself, so your message has been put together for you. Copy it, or open it in your mail app, and send it to:</p>
+          <span class="addr" id="sent-addr"></span>
+          <div class="sent-actions">
+            <button class="hud-btn" type="button" id="sent-copy">[ Copy message ]</button>
+            <a class="hud-btn" id="sent-mail" href="#">[ Open in mail app ]</a>
+            <button class="hud-btn" type="button" id="sent-again">[ New message ]</button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <div class="direct">
+      <section class="about-sec" aria-labelledby="c-direct">
+        <h2 id="c-direct">Direct line</h2>
+        <a class="direct-mail" id="direct-mail" href="#"></a>
+        <div class="direct-actions"><button class="hud-btn" type="button" id="direct-copy">[ Copy email ]</button></div>
+        <p class="reply-note">Open to freelance, collaborations and full-time roles in motion, UI/UX and 3D.</p>
+      </section>
+      <section class="about-sec" aria-labelledby="c-else" id="c-else-wrap">
+        <h2 id="c-else">Elsewhere</h2>
+        <ul class="elsewhere" id="elsewhere"></ul>
+      </section>
+    </div>
+  </section>
+
+  <!-- PLACEHOLDER PAGES -->
+  <section class="view stub" id="view-stub" hidden aria-labelledby="stub-title">
+    <div class="window" data-perch>
+      <div class="window-bar"><span class="sys" aria-hidden="true">[▪]</span><span>Directory</span></div>
+      <div class="stub-body">
+        <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <p class="label status">Status: under construction</p>
+        <h1 id="stub-title">About</h1>
+        <p id="stub-copy">This page is still being built.</p>
+        <a class="hud-btn" href="#portfolio">[ See my work ]</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="scrim" id="scrim"></div>
+<!-- PORTFOLIO: a window that pops up over the home screen -->
+<div class="window pop" id="win" role="region" aria-labelledby="roller" tabindex="-1" hidden>
+  <div class="window-bar">
+    <span class="sys" aria-hidden="true">[▪]</span>
+    <svg class="folder" viewBox="0 0 13 11" aria-hidden="true"><path d="M.5 1.5h4l1 1.5h7v7.5H.5z" fill="none" stroke="currentColor"/></svg>
+    <h2 class="roller" id="roller"><span>Portfolio</span></h2>
+    <div class="win-actions">
+      <a class="chip" id="case-link" href="#panty-stocking" hidden>View case study</a>
+    </div>
+  </div>
+  <div class="layers">
+    <div class="port-layer" id="port-layer">
+      <div class="port-index" id="grid">
+        <div class="port-head">
+          <div class="corners" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+          <h2>PORTFOLIO</h2>
+        </div>
+        <div class="port-jump label" role="group" aria-label="Jump to a section">
+          <button type="button" data-jump="sec-motion"><span><i>01</i>Motion</span><em>03 projects</em></button>
+          <button type="button" data-jump="sec-interactive"><span><i>02</i>Interactive design</span><em>In progress</em></button>
+        </div>
+        <section class="port-sec" id="sec-motion" aria-labelledby="sec-motion-h">
+          <div class="sec-head">
+            <span class="label sec-num">01</span><h3 id="sec-motion-h">Motion</h3>
+            <p class="label sec-tags">Title sequence<span>◆</span>Branding<span>◆</span>Identity</p>
+          </div>
+          <div class="tiles">
+            <button class="card" data-project="ps"><span class="tile-id label">001</span><div class="thumb" data-perch><video class="tv" data-src="assets/video/panty-stocking.mp4" poster="assets/thumb-ps.jpg" muted playsinline preload="none" aria-hidden="true"></video></div><span class="tile-label label">Panty &amp; Stocking Title Sequence<em>MOV</em></span></button>
+            <button class="card" data-project="gm"><span class="tile-id label">002</span><div class="thumb" data-perch><video class="tv" data-src="assets/video/gentle-monster.mp4" poster="assets/video/gm-poster.jpg" muted playsinline preload="none" aria-hidden="true"></video></div><span class="tile-label label">GENTLE MONSTER Brand Identity<em>MOV</em></span></button>
+            <button class="card" data-project="cc"><span class="tile-id label">003</span><div class="thumb" data-perch><video class="tv" data-src="assets/video/creative-collision-gravity.mp4" poster="assets/thumb-cc.jpg" muted playsinline preload="none" aria-hidden="true"></video></div><span class="tile-label label">Creative Collision: Gravity<em>MOV</em></span></button>
+          </div>
+        </section>
+        <section class="port-sec" id="sec-interactive" aria-labelledby="sec-int-h">
+          <div class="sec-head">
+            <span class="label sec-num">02</span><h3 id="sec-int-h">Interactive design</h3>
+            <p class="label sec-tags">UI/UX<span>◆</span>Web<span>◆</span>Prototyping</p>
+          </div>
+          <div class="tiles">
+            <div class="soon-tile">
+              <span class="label">Loading new work<b class="caret" aria-hidden="true">_</b></span>
+              <h4>Coming soon</h4>
+              <p>Interactive projects are on the way. This site is one of them.</p>
+            </div>
+          </div>
+        </section>
+      </div>
+      <div class="project" id="project" hidden>
+        <button class="back-pill label" id="back">&lt; Back</button>
+        <div class="media" id="media"></div>
+        <p id="project-blurb"></p>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="scanlines" aria-hidden="true"></div>
+
+<script src="vendor/three.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
